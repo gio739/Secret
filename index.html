@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Hi 🙂</title>
+  <style>
+    body {
+      background: #0f172a;
+      color: #e5e7eb;
+      font-family: 'Courier New', monospace;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      padding: 20px;
+    }
+    #text {
+      font-size: 20px;
+      max-width: 750px;
+      line-height: 1.6;
+      white-space: pre-wrap;
+    }
+  </style>
+</head>
+<body>
+
+<div id="text"></div>
+
+<script>
+  const message = [
+`Hello Adi,
+this might not be the longest message you’ll ever read, but it’s definitely one of the most sincere ones I’ve written. I really hope you appreciate this, even just a little (malamang maa-appreciate mo naman ‘to 😅).
+
+First of all, thank you. Genuinely. These past few days meant more to me than you probably realize. At least during this time, I got to talk to someone new , someone who made conversations feel light and real. Most of the time kasi, my conversations with people feel… meh. But with you, it was different. Kahit short talks lang, I felt a kind of joy I honestly haven’t experienced in a long time.
+
+I know naman that I was pretty obvious from the start, right? And yeah, I’m choosing to risk our friendship habang maaga pa , habang light pa lang ang lahat , para rin hindi ako masyadong ma-attach nang sobra. I’d rather be honest now than regret staying silent later.
+
+I usually just saw you during recess, nothing too special back then. But one moment that really stuck with me was during the culminating activity, when you did that cosplay. I don’t know why, but that memory stayed with me. Then there was that occurrence on November 28. Something small, but it left a trace of you in my mind that I couldn’t really shake off.
+
+And just to be clear, it’s not about how you look or your appearance. What made me like you was your presence. You seemed like someone genuinely nice, kind, and friendly the type of person who feels comforting to be around. You gave off this vibe na parang “okay ka inside and out,” and that really stood out to me.
+
+Those little interactions we had through messages meant so much more than they probably should have. I mean, WDYM? Late night talks, random thoughts, deep and sometimes nonsense conversations  those moments mattered to me. Maybe not the first time I’ve had those kinds of talks, but they definitely felt different with you.
+
+I don’t really have much to expect, especially since we haven’t actually met properly. I’m not asking you to do anything, and I’m not expecting you to reciprocate my feelings. I just wanted you to know the truth  na totoo ‘to, and hindi lang basta trip or joke.
+
+Also, just so you know, that time when Aron messaged you about the “reto,” I already liked you. When she told me you said, “wag na, di ako magugustuhan niyan,” in my head I was literally like, “fudge you, gusto na nga kita eh” 😭 HAHAHA.
+
+So yeah, in summary… I like you.
+And once again, thank you for being a friend, even if it was just for a short period of time. I still don’t really know why you accepted my friend request, why you replied to my message back then, or why we even started talking  but I’m really grateful that you did.
+
+Just between us, I was actually getting help from one of my close friends when we first started talking because I had absolutely no idea what to say. I felt like one wrong move would end everything in an instant. That’s how much I cared, even from the start.
+
+Alright, that’s enough from me.
+Thank you for reading this. Merry Christmas and Happy New Year.
+And sorry if this message is still kinda short… I tried 😅`
+  ];
+
+  const speed = 70; // typing speed (human-friendly)
+  let char = 0;
+  const textDiv = document.getElementById("text");
+
+  function typeText() {
+    if (char < message[0].length) {
+      textDiv.innerHTML += message[0].charAt(char);
+      char++;
+      setTimeout(typeText, speed);
+    }
+  }
+
+  typeText();
+</script>
+
+</body>
+</html>
